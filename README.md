@@ -3,11 +3,11 @@
 
 <table>
   <tr>
-    <td width="456">
+    <td width="436">
       <img
-        src="https://file.garden/awPHg17rMZAWjlVU/2026_11_22_13u_Kleki.png"
-        width="456"
-        height="400"
+        src="https://github.com/xiaxelrod/xiaxelrod/blob/main/UntitledMadewithFlexClip-ezgif.com-crop.gif?raw=true"
+        width="436"
+        height="461"
         alt="this is me">
     </td>
     <td align="center">
