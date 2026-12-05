@@ -3,17 +3,13 @@
 
 <table>
   <tr>
-    <td width="456">
-      <img
-        src="https://file.garden/awPHg17rMZAWjlVU/2026_11_22_13u_Kleki.png"
-        width="456"
-        height="400"
-        alt="this is me">
+    <td width="436">
+     ![this is me](https://media.giphy.com/media/MJ9AsgY2YYnbtNX0ZX/giphy.gif)
     </td>
     <td align="center">
       <a href="https://git.io/typing-svg">
         <img
-          src="https://readme-typing-svg.demolab.com?font=Science+Gothic&pause=1000&color=3D2249&background=07070A&center=true&vCenter=true&random=true&width=435&height=45&lines=%22+SAY+MY+NAME!+SAY+MY+NAME!+%22;RWQFSFASXC+!+!+"
+          src="https://readme-typing-svg.demolab.com?font=Tiny5+Duo&duration=3000&pause=1000&color=F6E8EAE6&background=22181C92&center=true&vCenter=true&width=435&lines=ARE+WE+HAVING+FUN+YET%3F;ARE+WE+HAVING+FUN+YET%3F+%3F;ARE+WE+HAVING+FUN+YET%3F+%3F+%3F;%28+HUH%3F+CAUSE+I+CAN'T+TELL....+%29"
       alt="Typing SVG">
     </a>
   
