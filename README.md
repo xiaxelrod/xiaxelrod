@@ -20,7 +20,7 @@
     <td align="center">
       <a href="https://git.io/typing-svg">
         <img
-          src="https://readme-typing-svg.demolab.com?font=Geist+Pixel&pause=250&color=95ABB7&background=0C061AD6&center=true&vCenter=true&width=435&lines=%3E+How+do+you+know+my+name%3F;%3E+Are+you+the+same+one;%3E+from+my+dreams+again%3F"
+          src="https://readme-typing-svg.demolab.com?font=Geist+Pixel&pause=250&color=9A8C98&background=22223BD6&center=true&vCenter=true&width=435&lines=%3E+How+do+you+know+my+name%3F;%3E+Are+you+the+same+one;%3E+from+my+dreams+again%3F"
       alt="Typing SVG">
     </a>
   
