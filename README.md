@@ -20,27 +20,27 @@
     <td align="center">
       <a href="https://git.io/typing-svg">
         <img
-          src="https://readme-typing-svg.demolab.com?font=Geist+Pixel&pause=250&color=9A8C98&background=22223BD6&center=true&vCenter=true&width=435&lines=%3E+How+do+you+know+my+name%3F;%3E+Are+you+the+same+one;%3E+from+my+dreams+again%3F"
+          src="https://readme-typing-svg.demolab.com?font=Geist+Pixel&pause=250&color=FFF7FD&background=000000D6&center=true&vCenter=true&width=435&lines=%3E+How+do+you+know+my+name%3F;%3E+Are+you+the+same+one;%3E+from+my+dreams+again%3F"
       alt="Typing SVG">
     </a>
   
   <p align=center>
-</br> ${\textsf{\color{#f2e9e4} xiax}}$ ‎  ‎  ‎ ${\textsf{\color{#c9ada7} elandq}}$ ‎  ‎   ‎‎ ${\textsf{\color{#9a8c98} AL}}$
+</br> ${\textsf{\color{#c5c5c5} xiax}}$ ‎  ‎  ‎ ${\textsf{\color{#7c7c80} elandq}}$ ‎  ‎   ‎‎ ${\textsf{\color{#4c4c50} AL}}$
 </br>
-${\textsf{\color{#f2e9e4} she/her}}$ ‎  ‎‎ ‎ ‎ ‎ ${\textsf{\color{#f2e9e4} he/him}}$ ‎  ‎ ‎ ${\textsf{\color{#c9ada7} (or they)}}$
+${\textsf{\color{#c5c5c5} she/her}}$ ‎  ‎‎ ‎ ‎ ‎ ${\textsf{\color{#c5c5c5} he/him}}$ ‎  ‎ ‎ ${\textsf{\color{#7c7c80} (or they)}}$
   </br>
-${\textsf{\color{#f2e9e4} i like:}}$ ${\textsf{\color{#f2e9e4} FnaF, CaW, dr. steel,}}$ ${\textsf{\color{#c9ada7} ADON, warden,}}$ ${\textsf{\color{#9a8c98} and dark deception}}$
+${\textsf{\color{#c5c5c5} i like:}}$ ${\textsf{\color{#c5c5c5} FnaF, CaW, dr. steel,}}$ ${\textsf{\color{#7c7c80} ADON, warden,}}$ ${\textsf{\color{#4c4c50} and dark deception}}$
 </br>
 </br>
-${\textsf{\color{#f2e9e4} ponytown info:}}$
+${\textsf{\color{#c5c5c5} ponytown info:}}$
 </br>
-${\textsf{\color{#c9ada7} c+h is free for everyone if i'm not with someone,}}$ ${\textsf{\color{#f2e9e4} i am usually with someone who may be uncomfortable}}$ ${\textsf{\color{#f2e9e4}with c+h ing randomly, ask them first!!}}$
+${\textsf{\color{#7c7c80} c+h is free for everyone if i'm not with someone,}}$ ${\textsf{\color{#c5c5c5} i am usually with someone who may be uncomfortable}}$ ${\textsf{\color{#c5c5c5}with c+h ing randomly, ask them first!!}}$
 </br>
 </br>
-${\textsf{\color{#c9ada7} you can find me near market, spawn, or under bakery,}}$ ${\textsf{\color{#9a8c98} i may be elsewhere, as i may be with a friend}}$
+${\textsf{\color{#7c7c80} you can find me near market, spawn, or under bakery,}}$ ${\textsf{\color{#4c4c50} i may be elsewhere, as i may be with a friend}}$
   </br>
    </br>
-${\textsf{\color{#c9ada7} typically semi-on tab,}}$ ${\textsf{\color{#c9ada7} whisper me! i don't see public chats much}}$
+${\textsf{\color{#7c7c80} typically semi-on tab,}}$ ${\textsf{\color{#c5c5c5} whisper me! i don't see public chats much}}$
 </br> 
       </p>
     </td>
@@ -60,7 +60,7 @@ ${\textsf{\color{#c9ada7} typically semi-on tab,}}$ ${\textsf{\color{#c9ada7} wh
 ----------------------------
                  
   
-[strawpage (more information)](https://xiax.straw.page) $${\color{#f2e9e4}▓▓}$$    [atabook](https://noxious.atabook.org) $${\color{#f2e9e4}▓▓}$$    [prns.cc](https://pronouns.cc/@Xiax)    
+[strawpage (more information)](https://xiax.straw.page) $${\color{#4c4c50}▓▓}$$    [atabook](https://noxious.atabook.org) $${\color{#4c4c50}▓▓}$$    [prns.cc](https://pronouns.cc/@Xiax)    
   
 ----------------------------
 
