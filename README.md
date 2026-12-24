@@ -1,11 +1,18 @@
 ----------------------------
+
+<img 
+  src="https://github.com/xiaxelrod/xiaxelrod/blob/main/image-2024-05-23-214758211.png"
+  width="1500"
+  height="75"
+  alt="divider">
+
 ----------------------------
 
 <table>
   <tr>
     <td width="436">
       <img
-        src="https://github.com/xiaxelrod/xiaxelrod/blob/main/UntitledMadewithFlexClip-ezgif.com-crop.gif?raw=true"
+        src="https://file.garden/awPHg17rMZAWjlVU/2026_12_23_111_Kleki.png"
         width="436"
         height="461"
         alt="this is me">
@@ -13,41 +20,47 @@
     <td align="center">
       <a href="https://git.io/typing-svg">
         <img
-          src="https://readme-typing-svg.demolab.com?font=Science+Gothic&pause=1000&color=3D2249&background=07070A&center=true&vCenter=true&random=true&width=435&height=45&lines=%22+SAY+MY+NAME!+SAY+MY+NAME!+%22;RWQFSFASXC+!+!+"
+          src="https://readme-typing-svg.demolab.com?font=Geist+Pixel&pause=250&color=95ABB7&background=0C061AD6&center=true&vCenter=true&width=435&lines=%3E+How+do+you+know+my+name%3F;%3E+Are+you+the+same+one;%3E+from+my+dreams+again%3F"
       alt="Typing SVG">
     </a>
   
   <p align=center>
-</br> ${\textsf{\color{#2B1E33} xiax}}$ ‎  ‎  ‎ ${\textsf{\color{#3B283A} elandq}}$ ‎  ‎   ‎‎ ${\textsf{\color{#3B283A} RXQ}}$
+</br> ${\textsf{\color{#f2e9e4} xiax}}$ ‎  ‎  ‎ ${\textsf{\color{#c9ada7} elandq}}$ ‎  ‎   ‎‎ ${\textsf{\color{#9a8c98} AL}}$
 </br>
-${\textsf{\color{#2B1E33} she/her}}$ ‎  ‎‎ ‎ ‎ ‎ ${\textsf{\color{#2B1E33} he/him}}$ ‎  ‎ ‎ ${\textsf{\color{#2B1E33} (or they)}}$
+${\textsf{\color{#f2e9e4} she/her}}$ ‎  ‎‎ ‎ ‎ ‎ ${\textsf{\color{#f2e9e4} he/him}}$ ‎  ‎ ‎ ${\textsf{\color{#c9ada7} (or they)}}$
   </br>
-${\textsf{\color{#3B283A} i like:}}$ ${\textsf{\color{#3B283A} FnaF, CaW, dr. steel,}}$ ${\textsf{\color{#2B1E33} ADON, warden,}}$ ${\textsf{\color{#2B1E33} and dark deception}}$
+${\textsf{\color{#f2e9e4} i like:}}$ ${\textsf{\color{#f2e9e4} FnaF, CaW, dr. steel,}}$ ${\textsf{\color{#c9ada7} ADON, warden,}}$ ${\textsf{\color{#9a8c98} and dark deception}}$
 </br>
 </br>
-${\textsf{\color{#42343E} ponytown info:}}$
+${\textsf{\color{#f2e9e4} ponytown info:}}$
 </br>
-${\textsf{\color{#3B283A} c+h is free for everyone if i'm not with someone,}}$ ${\textsf{\color{#3B283A} i am usually with someone who may be uncomfortable}}$ ${\textsf{\color{#3B283A}with c+h ing randomly, ask them first!!}}$
+${\textsf{\color{#c9ada7} c+h is free for everyone if i'm not with someone,}}$ ${\textsf{\color{#f2e9e4} i am usually with someone who may be uncomfortable}}$ ${\textsf{\color{#f2e9e4}with c+h ing randomly, ask them first!!}}$
 </br>
 </br>
-${\textsf{\color{#42343E} you can find me near market, spawn, or under bakery,}}$ ${\textsf{\color{#42343E} i may be elsewhere, as i may be with a friend}}$
+${\textsf{\color{#c9ada7} you can find me near market, spawn, or under bakery,}}$ ${\textsf{\color{#9a8c98} i may be elsewhere, as i may be with a friend}}$
   </br>
    </br>
-${\textsf{\color{#3B283A} typically semi-on tab,}}$ ${\textsf{\color{#3B283A} whisper me! i don't see public chats much}}$
+${\textsf{\color{#c9ada7} typically semi-on tab,}}$ ${\textsf{\color{#c9ada7} whisper me! i don't see public chats much}}$
 </br> 
       </p>
     </td>
   </tr>
 </table>
 
-<img alt="Static Badge" src="https://img.shields.io/badge/CAM%20%80%2011-1987-3B283A"> <img alt="Static Badge" src="https://img.shields.io/badge/꩜%20the%20ghoul%20꩜-11081F"> ![](https://komarev.com/ghpvc/?username=xiaxelrod&color=42343E&label=paper-pals)
+<img alt="Static Badge" src="https://img.shields.io/badge/LMX-FACILITIES-e09f3e"> <img alt="Static Badge" src="https://img.shields.io/badge/⁴⁰⁴%20the%20covrus%20⁴⁰⁴-22223b"> ![](https://komarev.com/ghpvc/?username=xiaxelrod&color=4a4e69&label=haxors)
 
 
 ----------------------------
+
+<img 
+  src= "https://github.com/xiaxelrod/xiaxelrod/blob/main/image-2024-05-23-214816539.png"
+  width="1500"
+  height="75">
+
 ----------------------------
                  
   
-[strawpage (more information)](https://xiax.straw.page) $${\color{#3B283A}꩜}$$    [atabook](https://noxious.atabook.org) $${\color{#3B283A}꩜}$$    [prns.cc](https://pronouns.cc/@Xiax)    
+[strawpage (more information)](https://xiax.straw.page) $${\color{#f2e9e4}▓▓}$$    [atabook](https://noxious.atabook.org) $${\color{#f2e9e4}▓▓}$$    [prns.cc](https://pronouns.cc/@Xiax)    
   
 ----------------------------
 
@@ -71,7 +84,7 @@ ${\textsf{\color{#3B283A} typically semi-on tab,}}$ ${\textsf{\color{#3B283A} wh
 <details>
  <summary><b>dni</b></summary>
   
-  - Darkshippers, Proshippers, Radqueers, creators/consumers of media that promote and glorify things such as rape, incest, beastiality, necrophilia, pedophilia, tragedies (I prefer not to see nor interact with things like this).
+  - Darkshippers, Proshippers, Radqueers, creators/consumers of media that promote and glorify things such as rape, incest, beastiality, necrophilia, pedophilia, tragedies (I prefer not to see nor interact with things like this anymore).
   -  Boundary breakers.
   -  Racists.
   -  Transphobes, Homophobes, Sexists.
