@@ -89,13 +89,7 @@ Information
 </details>
     </td></tr></caption></table>
   </details>
- <br>
-<details> 
-  <summary> 
-Ode to Revenge audio snippet
-  </summary>
-   <video src="https://github.com/user-attachments/assets/b4a9d06d-6aa8-482c-91fe-235ef0229b81" alt=OdeOde/>
- </details>
+
      
   <table align=center>
     <tr>      
@@ -107,7 +101,13 @@ Ode to Revenge audio snippet
 <br>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ <br>
 ──────────────────────────────── <br>
 </table>
-
+ <br>
+<details> 
+  <summary> 
+Ode to Revenge audio snippet
+  </summary>
+   <video src="https://github.com/user-attachments/assets/b4a9d06d-6aa8-482c-91fe-235ef0229b81" alt=OdeOde/>
+ </details>
 
 <img 
   src= "https://github.com/xiaxelrod/xiaxelrod/blob/main/image-2024-05-23-214816539.png"
