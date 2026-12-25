@@ -1,12 +1,8 @@
-----------------------------
-
 <img 
   src="https://github.com/xiaxelrod/xiaxelrod/blob/main/image-2024-05-23-214758211.png"
   width="1500"
   height="75"
   alt="divider">
-
-----------------------------
 
 <table>
   <tr>
@@ -105,14 +101,11 @@ Information
 ──────────────────────────────── <br>
 </table>
 
-----------------------------
 
 <img 
   src= "https://github.com/xiaxelrod/xiaxelrod/blob/main/image-2024-05-23-214816539.png"
   width="1500"
   height="75">
-
-----------------------------
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
