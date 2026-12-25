@@ -99,7 +99,7 @@ Information
       <td>
         
  <br>
-        <div align=center><img src="https://img.shields.io/badge/l i n k s-rgba(166,166,166,1)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /><br> <img width="364" height="150" alt="690727988-f683302a-3b07-4492-b5cf-e8c0351ed7c1 (1)" src="https://file.garden/awPHg17rMZAWjlVU/2026_12_24_11y_Kleki.png" />
+        <div align=center><img src="https://img.shields.io/badge/l i n k s-rgba(166,166,166,1)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /><br> <img width="364" height="150" alt="randezrandezrandezvous" src="https://file.garden/awPHg17rMZAWjlVU/2026_12_24_11y_Kleki.png" />
 <br> ──────────────────────────────── <br>  <br> <a href="https://noxious.atabook.org"><img src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> , <a href="https://xiax.straw.page"><img src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> , <a href="https://prounouns.cc/@Xiax"><img src="https://img.shields.io/badge/prns.cc-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
 <br>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ <br>
 ──────────────────────────────── <br>
