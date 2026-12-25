@@ -20,7 +20,7 @@
     <td align="center">
       <a href="https://git.io/typing-svg">
         <img
-          src="https://readme-typing-svg.demolab.com?font=Geist+Pixel&pause=250&color=FFF7FD&background=000000D6&center=true&vCenter=true&width=435&lines=%3E+How+do+you+know+my+name%3F;%3E+Are+you+the+same+one;%3E+from+my+dreams+again%3F"
+          src="https://readme-typing-svg.demolab.com?font=Geist+Pixel&pause=250&color=FFF7FD&background=000000D6&center=true&vCenter=true&width=435&lines=%3E+The+greatest+thing;%3E+You'll+ever+learn;%3E+Is+to+get+revenge;%3E+And+watch+everybody+burn!"
       alt="Typing SVG">
     </a>
   
@@ -47,40 +47,40 @@ ${\textsf{\color{#7c7c80} typically semi-on tab,}}$ ${\textsf{\color{#c5c5c5} wh
   </tr>
 </table>
 
-<img alt="Static Badge" src="https://img.shields.io/badge/LMX-FACILITIES-e09f3e"> <img alt="Static Badge" src="https://img.shields.io/badge/⁴⁰⁴%20the%20covrus%20⁴⁰⁴-22223b"> ![](https://komarev.com/ghpvc/?username=xiaxelrod&color=4a4e69&label=haxors)
+<p align="center">
+  <img src="https://img.shields.io/badge/LMX-FACILITIES-c5c5c5" alt="Where I come from">
+  <img src="https://img.shields.io/badge/⁴⁰⁴%20the%20covrus%20⁴⁰⁴-7c7c80" alt="What I am">
+  <img src="https://komarev.com/ghpvc/?username=xiaxelrod&color=4c4c50&label=haxors" alt="hello people">
+</p>
 
 
-----------------------------
-
-<img 
-  src= "https://github.com/xiaxelrod/xiaxelrod/blob/main/image-2024-05-23-214816539.png"
-  width="1500"
-  height="75">
-
-----------------------------
-                 
-  
-[strawpage (more information)](https://xiax.straw.page) $${\color{#4c4c50}▓▓}$$    [atabook](https://noxious.atabook.org) $${\color{#4c4c50}▓▓}$$    [prns.cc](https://pronouns.cc/@Xiax)    
-  
-----------------------------
-
-<details>
+ <details> 
+  <summary> 
+Information
+  </a>
+</p>
+</summary>
+  <table align="center"><caption>
+    <tr><td align="left">
+   <p align="left"> 
+     <div align="left">
+          <details>
   <summary><b>byi</b></summary>
 
+  - i get uncomfortable with random friend requests, please don't try to randomly friend me if we have not interacted with each other.
+  - i block and hide freely.
   - i am quite a dry person sometimes, i don't mean anything bad by it-- it's just how i am.
   - Socially awkward, i don't do well with meeting new people/talking to people i've met before but haven't spoken to in a while.
   - i'm not comfortable using it/its or nounself/nameself pronouns. If those are the only pronouns listed, i'll use they/them or avoid pronouns when possible... If you don't like that, sorry.
   - i'm vocal about my dislikes--especially if I know you--even if you like them and I'm aware you do.
-  - i have a low social battery majority of the time, sorry if i dont keep conversation with you or i just shut down. it isn't your fault (unless your name is cryopathy then it is /j /lh)
-</details> 
-
+  - i have a low social battery majority of the time on ponytown, sorry if i dont keep conversation with you or i just shut down. it isn't your fault (unless your name is cryopathy then it is /j /lh)
+</details>
 <details>
   <summary><b>thin ice (unless you are a friend of mine or i've interacted with you before)</b></summary>
   
   - forsaken, dandy's World, MCYT/ARGs, cookie run, hetalia, animal hospital, dolly's factory, funhouse, TADC, hellaverse fandoms. most of you are insufferable. sorry.
   -  selfshippers. i've only had bad experiences with them. maybe i'll remove this if i meet the right people ( who aren't already my friends ) 
 </details>
-
 <details>
  <summary><b>dni</b></summary>
   
@@ -91,3 +91,28 @@ ${\textsf{\color{#7c7c80} typically semi-on tab,}}$ ${\textsf{\color{#c5c5c5} wh
   -  People who fetishize queer relationships.
   -  People who discriminate based on beliefs.
 </details>
+    </td></tr></caption></table>
+  </details>
+  
+  <table align=center>
+    <tr>      
+      <td>
+        
+ <br>
+        <div align=center><img src="https://img.shields.io/badge/l i n k s-rgba(166,166,166,1)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /><br> <img width="364" height="150" alt="690727988-f683302a-3b07-4492-b5cf-e8c0351ed7c1 (1)" src="https://file.garden/awPHg17rMZAWjlVU/2026_12_24_11y_Kleki.png" />
+<br> ──────────────────────────────── <br>  <br> <a href="https://noxious.atabook.org"><img src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> , <a href="https://xiax.straw.page"><img src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> , <a href="https://prounouns.cc/@Xiax"><img src="https://img.shields.io/badge/prns.cc-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
+<br>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ <br>
+──────────────────────────────── <br>
+</table>
+
+----------------------------
+
+<img 
+  src= "https://github.com/xiaxelrod/xiaxelrod/blob/main/image-2024-05-23-214816539.png"
+  width="1500"
+  height="75">
+
+----------------------------
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
