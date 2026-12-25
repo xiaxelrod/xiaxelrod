@@ -89,7 +89,8 @@ Information
 </details>
     </td></tr></caption></table>
   </details>
-  
+  <br>
+  <video src="https://github.com/xiaxelrod/xiaxelrod/blob/main/Ode%20to%20Revenge%20snippet.mp4" controls width="300"></video>
   <table align=center>
     <tr>      
       <td>
